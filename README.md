@@ -82,9 +82,9 @@ print("SYSTEM READY ⚡")
 
 💻 "CODING TERMINAL"
 
-$ whoami
+$ who am i
 
-Neelam
+Nishant
 
 $ current_goal
 
