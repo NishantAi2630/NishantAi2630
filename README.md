@@ -1,144 +1,208 @@
-⚡ Nishant // AI & CODE
+⚡ NISHANT.AI
 
-╔══════════════════════════════════════════╗
-║       ⚡ WELCOME TO MY DIGITAL SPACE ⚡   ║
-║                                          ║
-║       🤖 AI  •  💻 CODE  •  🚀 LEARN    ║
-╚══════════════════════════════════════════╝
+<div align="center">🤖 "NISHANT_AI.exe"
 
-🟡 ⚡ "SYSTEM ONLINE"
+⚡ AI • CODE • LEARN • CREATE • 🚀
 
-«🧠 Learning AI
-💻 Writing Code
-🔥 Breaking Problems
-🚀 Building Skills»
+""Typing SVG" (https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Welcome+to+NishantAi2630+%F0%9F%91%8B;AI+%26+Coding+Learner+%F0%9F%A4%96;Learning+the+Future+with+Code+%E2%9A%A1;Think.+Code.+Create.+Repeat.+%F0%9F%9A%80)" (https://git.io/typing-svg)
 
-⚡ status = "LEARNING"
+</div>---
 
-while status == "LEARNING":
-    🧠 learn()
-    💻 code()
-    🔥 experiment()
-    🚀 improve()
+⚡ "SYSTEM STATUS"
 
-print("SYSTEM READY ⚡")
+╭──────────────────────────────────────────╮
+│                                          │
+│  🟢 SYSTEM       : ONLINE                │
+│  🤖 AI MODE      : ACTIVE                │
+│  💻 CODING       : ACTIVE                │
+│  🧠 LEARNING     : 24/7                  │
+│  ⚡ ENERGY       : ██████████ 100%        │
+│  🚀 FUTURE       : LOADING...            │
+│                                          │
+╰──────────────────────────────────────────╯
 
-🔥 "MY POWER STACK"
+---
 
-┌──────────────────────────────────────┐
-│ 🐍 PYTHON        █████████░  90%     │
-│ 🤖 AI            ███████░░░  70%     │
-│ ⚡ GITHUB        ███████░░░  70%     │
-│ 🌐 WEB           █████░░░░░  50%     │
-│ 🔌 APIs          ████░░░░░░  40%     │
-└──────────────────────────────────────┘
+🧠 "ABOUT ME"
 
-⚡ "CURRENT MODE"
+class Nishant:
 
-🟢 ONLINE
+    name = "Nishant"
+    username = "NishantAi2630"
 
-🧠 Learning
-⚙️ Experimenting
-💻 Coding
-🔥 Improving
-🚀 Moving Forward
+    interests = [
+        "🤖 Artificial Intelligence",
+        "💻 Coding",
+        "🐍 Python",
+        "⚡ Technology",
+        "🧠 Learning"
+    ]
 
-🤖 "AI × HUMAN"
+    motto = "Learn → Code → Improve → Repeat 🚀"
 
-        🧠
-        │
-        ▼
-   💡 IDEA
-        │
-        ▼
-   💻 CODE
-        │
-        ▼
-   ⚡ AI POWER
-        │
-        ▼
-   🚀 CREATE
+---
 
-🧪 "EXPERIMENT LAB"
+<details>
+<summary>⚡ <b>CLICK TO ACTIVATE AI MODE</b></summary>🤖 INITIALIZING AI...
 
-⚡ ───────────────────────────── ⚡
+[████████████████████] 100%
 
-   THINK  →  CODE  →  TEST
+🧠 Neural System ........ READY
+⚡ Logic Engine ......... READY
+💻 Code Engine .......... READY
+🚀 Future Engine ........ READY
 
-              ↓
+╔════════════════════════╗
+║   🤖 AI MODE: ON ⚡    ║
+╚════════════════════════╝
 
-        ❌ FAIL ? 
-              │
-              ▼
-        🧠 LEARN
-              │
-              ▼
-        🔥 TRY AGAIN
-              │
-              ▼
-           🚀 WIN
+</details><details>
+<summary>🧠 <b>CLICK TO OPEN LEARNING ENGINE</b></summary>while True:
 
-⚡ ───────────────────────────── ⚡
-
-💻 "CODING TERMINAL"
-
-$ who am i
-
-Nishant
-
-$ current_goal
-
-Learn AI + Coding 🤖
-
-$ next_command
-
-keep_learning --forever
-
-$ result
-
-🚀 LIMITLESS
-
-⚡ "MY RULES"
-
-🔥 Don't fear errors.
-⚡ Turn errors into lessons.
-🧠 Keep learning.
-💻 Keep coding.
-🚀 Never stop improving.
-
-🟣 "ENERGY"
-
-╭────────────────────────────────────╮
-│                                    │
-│       ⚡ THINK DIFFERENT ⚡         │
-│       🤖 LEARN WITH AI             │
-│       💻 CODE WITH PURPOSE         │
-│       🚀 BUILD THE FUTURE          │
-│                                    │
-╰────────────────────────────────────╯
-
-🐍 "PYTHON MODE"
-
-future = "UNKNOWN"
-
-while future != "LIMITED":
     learn()
     practice()
     experiment()
     improve()
 
-    future = "🚀 BETTER"
+    if error:
+        learn_from_it()
 
-⚡ "FINAL TRANSMISSION"
+    print("🚀 Keep going!")
 
-╔══════════════════════════════════╗
+🔄 STATUS
+
+LEARNING LOOP: "RUNNING..."
+
+</details><details>
+<summary>🔐 <b>CLICK FOR SECRET MESSAGE</b></summary>╔══════════════════════════════╗
+║ 🔓 ACCESS GRANTED            ║
+║                              ║
+║ You found the hidden zone!   ║
+║                              ║
+║ ⚡ Think bigger              ║
+║ 🧠 Learn continuously        ║
+║ 💻 Build fearlessly          ║
+║ 🚀 Never stop                ║
+╚══════════════════════════════╝
+
+</details>---
+
+⚡ "POWER MATRIX"
+
+🐍 PYTHON          █████████░ 90%
+🤖 AI              ███████░░░ 70%
+🐙 GITHUB          ███████░░░ 70%
+🌐 WEB              █████░░░░░ 50%
+🔌 APIs             ████░░░░░░ 40%
+🧠 PROBLEM SOLVING  ████████░░ 80%
+
+---
+
+💻 "TERMINAL"
+
+$ whoami
+
+NishantAi2630
+
+$ current_mode
+
+AI + CODING ⚡
+
+$ mission
+
+learn --everyday
+
+$ error_handling
+
+learn_from_mistakes
+
+$ quit
+
+NEVER 🚀
+
+---
+
+🤖 "AI × HUMAN"
+
+                 🧠
+                 │
+                 ▼
+              💡 IDEA
+                 │
+                 ▼
+            🤖 AI POWER
+                 │
+                 ▼
+              💻 CODE
+                 │
+                 ▼
+              🧪 TEST
+                 │
+          ┌──────┴──────┐
+          ▼             ▼
+         ❌             ✅
+       LEARN           🚀
+          │             │
+          └──────┬──────┘
+                 ▼
+              IMPROVE
+
+---
+
+🎮 "INTERACTIVE MODE"
+
+<details>
+<summary>🎮 <b>PRESS START</b></summary>╔══════════════════════════════════╗
 ║                                  ║
-║       ⚡ KEEP LEARNING ⚡         ║
-║       🤖 KEEP BUILDING 🤖        ║
-║       🚀 KEEP GOING 🚀           ║
+║          🎮 GAME START           ║
+║                                  ║
+║     🧠 KNOWLEDGE  +10            ║
+║     💻 CODING     +20            ║
+║     ⚡ EXPERIENCE +30            ║
+║     🚀 MOTIVATION +100           ║
+║                                  ║
+║          LEVEL UP! 🔥            ║
 ║                                  ║
 ╚══════════════════════════════════╝
 
-🟢 "SYSTEM STATUS: ONLINE"
+</details>---
 
-⚡ AI MODE ACTIVATED | 💻 CODING MODE ACTIVATED | 🚀 FUTURE LOADING...
+🔥 "MY GOLDEN LOOP"
+
+       🧠 THINK
+          ↓
+       💡 CREATE
+          ↓
+       💻 CODE
+          ↓
+       🧪 TEST
+          ↓
+       ❌ FAIL
+          ↓
+       🧠 LEARN
+          ↓
+       🔥 IMPROVE
+          ↓
+       🚀 REPEAT
+          ↺
+
+---
+
+🌌 "FINAL TRANSMISSION"
+
+<div align="center">╔══════════════════════════════════════╗
+║                                      ║
+║       ⚡ NISHANT.AI SYSTEM ⚡         ║
+║                                      ║
+║       🤖 AI MODE      : ON            ║
+║       💻 CODE MODE    : ON            ║
+║       🧠 LEARNING     : ON            ║
+║       🚀 FUTURE       : LOADING...    ║
+║                                      ║
+║          >>> NEVER STOP <<<           ║
+║                                      ║
+╚══════════════════════════════════════╝
+
+⚡ "THINK • CODE • CREATE • REPEAT" 🚀
+
+</div>
